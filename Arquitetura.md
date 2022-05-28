@@ -1,6 +1,6 @@
 A arquitetura do projeto foi definida pelo grupo durante o _brainstorm_ inicial. 
 
-Optamos por utilizar como tecnologia principal o `Node.js` para o desenvolvimento do _frontend_ e do _backend_. E o banco de dados MySQL.
+Optamos por utilizar como tecnologia principal o `Node.js` para o desenvolvimento do _frontend_ (React e Typescript) e do _backend_ (NestJS e Typescript). E o banco de dados MySQL.
 
 ## Modelo Banco de dados
 
