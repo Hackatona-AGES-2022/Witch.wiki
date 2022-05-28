@@ -25,3 +25,15 @@ O frontend do projeto foi desenvolvido utilizando a tecnologia React junto do ty
 
 No backend do projeto foi utilizado o NestJS, framework de backend que possui abordagem similar a estrutura de módulos, serviços e guards do framework Angular (Google). Com NestJS é possível criar explícitas delimitações dos níveis de código na arquitetura do servidor além de facilitar o ramp up de membros do time que já possuem experiência com o Angular e com o frontend. 
 Mais sobre o NestJS: https://nestjs.com/
+
+## AWS
+
+O time não chegou a configurar o sistema AWS para a nossa aplicação, mas criamos uma arquitetura para o sistema.
+
+![image](https://user-images.githubusercontent.com/55322390/170829806-c36d5bae-60f4-4b3f-9bda-ab8dbb4587d9.png)
+
+Para o `frontend` decidimos seguir a recomendação da AWS para aplicações que utilizam _JavaScript frameworks_ para implementar uma _single-page application_.  Onde utilizamos o [Amazon Simple Storage Service](https://aws.amazon.com/s3/) (Amazon S3) and [Amazon CloudFront](https://aws.amazon.com/cloudfront/).
+
+Para o `backend` decidimos utilizar o [Amazon ECS](https://aws.amazon.com/ecs/) com o [AWS Fargate](https://aws.amazon.com/fargate/).
+
+Para o armazenamento de dados iremos utilizar o [Amazon RDS](https://aws.amazon.com/pt/rds/).
