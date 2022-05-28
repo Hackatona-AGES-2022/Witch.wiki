@@ -1,6 +1,4 @@
-# User Stories
-
-## Para mais detalhes clique nas User Stories
+Para mais detalhes clique nas User Stories
 
 <details>
 <summary><b>US01</b> Login </summary>
