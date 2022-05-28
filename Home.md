@@ -1,4 +1,4 @@
-O projeto foi realizado e idealizado pela equipe Witch (Woman in tech). A equipe composta por:
+O projeto foi idealizado e realizado  pela equipe Witch (Woman in tech). A equipe composta por:
 
 - Aléxia Dorneles
 - Clara D'Ávila
